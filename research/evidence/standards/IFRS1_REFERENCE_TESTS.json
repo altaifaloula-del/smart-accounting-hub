@@ -1,0 +1,59 @@
+{
+  "scope": "synthetic arithmetic only",
+  "tests": [
+    {
+      "id": "net adjustment",
+      "expected": -10000,
+      "actual": -10000,
+      "status": "PASS"
+    },
+    {
+      "id": "equity",
+      "expected": 990000,
+      "actual": 990000,
+      "status": "PASS"
+    },
+    {
+      "id": "assets",
+      "expected": 2510000,
+      "actual": 2510000,
+      "status": "PASS"
+    },
+    {
+      "id": "liabilities",
+      "expected": 1520000,
+      "actual": 1520000,
+      "status": "PASS"
+    },
+    {
+      "id": "balance",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "annual depreciation",
+      "expected": 100000,
+      "actual": 100000,
+      "status": "PASS"
+    },
+    {
+      "id": "incremental depreciation",
+      "expected": 20000,
+      "actual": 20000,
+      "status": "PASS"
+    },
+    {
+      "id": "comparative profit",
+      "expected": 180000,
+      "actual": 180000,
+      "status": "PASS"
+    },
+    {
+      "id": "lease net",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    }
+  ]
+}
