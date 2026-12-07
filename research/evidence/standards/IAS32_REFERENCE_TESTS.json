@@ -1,0 +1,59 @@
+{
+  "scope": "synthetic arithmetic and simplified logic only",
+  "tests": [
+    {
+      "id": "liability",
+      "expected": 922687.09,
+      "actual": 922687.09,
+      "status": "PASS"
+    },
+    {
+      "id": "equity",
+      "expected": 77312.91,
+      "actual": 77312.91,
+      "status": "PASS"
+    },
+    {
+      "id": "interest year 1",
+      "expected": 73814.97,
+      "actual": 73814.97,
+      "status": "PASS"
+    },
+    {
+      "id": "closing year 1",
+      "expected": 946502.06,
+      "actual": 946502.06,
+      "status": "PASS"
+    },
+    {
+      "id": "maturity",
+      "expected": 1000000,
+      "actual": 1000000,
+      "status": "PASS"
+    },
+    {
+      "id": "treasury net equity decrease",
+      "expected": 10000,
+      "actual": 10000,
+      "status": "PASS"
+    },
+    {
+      "id": "net equity proceeds",
+      "expected": 980000,
+      "actual": 980000,
+      "status": "PASS"
+    },
+    {
+      "id": "offset permitted",
+      "expected": 30000,
+      "actual": 30000,
+      "status": "PASS"
+    },
+    {
+      "id": "offset denied",
+      "expected": 100000,
+      "actual": 100000,
+      "status": "PASS"
+    }
+  ]
+}
