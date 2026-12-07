@@ -1,0 +1,57 @@
+{
+  "scope": "synthetic arithmetic only; no live rates or ERP tests",
+  "assumptions": [
+    "SAR per foreign currency unit; ordinary trade balances; no hedge or fees",
+    "translation example opening net assets 100000 at 4.1, profit 20000 at 4.1, closing net assets 120000 at 4.2, no other equity movements"
+  ],
+  "tests": [
+    {
+      "id": "initial",
+      "expected": 40000,
+      "actual": 40000,
+      "status": "PASS"
+    },
+    {
+      "id": "closing payable loss",
+      "expected": 1000,
+      "actual": 1000,
+      "status": "PASS"
+    },
+    {
+      "id": "settlement gain",
+      "expected": 500,
+      "actual": 500,
+      "status": "PASS"
+    },
+    {
+      "id": "receivable closing loss",
+      "expected": 500,
+      "actual": 500,
+      "status": "PASS"
+    },
+    {
+      "id": "partial settlement gain",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "remaining payable",
+      "expected": 24600,
+      "actual": 24600,
+      "status": "PASS"
+    },
+    {
+      "id": "translation OCI residual",
+      "expected": 12000,
+      "actual": 12000,
+      "status": "PASS"
+    },
+    {
+      "id": "zero rate rejected",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
