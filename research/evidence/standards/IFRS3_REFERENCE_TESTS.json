@@ -1,0 +1,48 @@
+{
+  "scope": "synthetic arithmetic only; not application tests",
+  "assumptions": "All amounts SAR; qualifying business and control assumed; NCI amounts supplied, not valued by function; tax example assumes additional DTL 40000; bargain candidate requires reassessment before recognition.",
+  "tests": [
+    {
+      "id": "full goodwill",
+      "expected": 250000,
+      "actual": 250000,
+      "status": "PASS"
+    },
+    {
+      "id": "partial goodwill",
+      "expected": 200000,
+      "actual": 200000,
+      "status": "PASS"
+    },
+    {
+      "id": "bargain candidate",
+      "expected": 100000,
+      "actual": 100000,
+      "status": "PASS"
+    },
+    {
+      "id": "step acquisition",
+      "expected": 150000,
+      "actual": 150000,
+      "status": "PASS"
+    },
+    {
+      "id": "tax effect",
+      "expected": 40000,
+      "actual": 40000,
+      "status": "PASS"
+    },
+    {
+      "id": "zero goodwill",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "invalid input",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
