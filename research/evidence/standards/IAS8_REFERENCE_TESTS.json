@@ -1,0 +1,59 @@
+{
+  "scope": "synthetic arithmetic; not application tests",
+  "tests": [
+    {
+      "id": "original annual depreciation",
+      "expected": 20000,
+      "actual": 20000,
+      "status": "PASS"
+    },
+    {
+      "id": "carrying after two years",
+      "expected": 80000,
+      "actual": 80000,
+      "status": "PASS"
+    },
+    {
+      "id": "revised annual depreciation",
+      "expected": 16000,
+      "actual": 16000,
+      "status": "PASS"
+    },
+    {
+      "id": "revised residual",
+      "expected": 14000,
+      "actual": 14000,
+      "status": "PASS"
+    },
+    {
+      "id": "prior error comparative profit",
+      "expected": 270000,
+      "actual": 270000,
+      "status": "PASS"
+    },
+    {
+      "id": "prior error closing equity",
+      "expected": 470000,
+      "actual": 470000,
+      "status": "PASS"
+    },
+    {
+      "id": "tax adjusted equity reduction",
+      "expected": 24000,
+      "actual": 24000,
+      "status": "PASS"
+    },
+    {
+      "id": "policy inventory adjustment",
+      "expected": 20000,
+      "actual": 20000,
+      "status": "PASS"
+    },
+    {
+      "id": "invalid life rejected",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
