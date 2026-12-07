@@ -1,0 +1,65 @@
+{
+  "scope": "synthetic arithmetic; not application tests",
+  "tests": [
+    {
+      "id": "weighted shares",
+      "expected": 1100000,
+      "actual": 1100000,
+      "status": "PASS"
+    },
+    {
+      "id": "basic EPS",
+      "expected": 1,
+      "actual": 1,
+      "status": "PASS"
+    },
+    {
+      "id": "bonus restatement",
+      "expected": 0.8,
+      "actual": 0.8,
+      "status": "PASS"
+    },
+    {
+      "id": "TERP",
+      "expected": 9,
+      "actual": 9,
+      "status": "PASS"
+    },
+    {
+      "id": "rights factor",
+      "expected": 1.1111,
+      "actual": 1.1111,
+      "status": "PASS"
+    },
+    {
+      "id": "options increment",
+      "expected": 20000,
+      "actual": 20000,
+      "status": "PASS"
+    },
+    {
+      "id": "convertible after tax",
+      "expected": 80000,
+      "actual": 80000,
+      "status": "PASS"
+    },
+    {
+      "id": "combined diluted EPS",
+      "expected": 0.9516,
+      "actual": 0.9516,
+      "status": "PASS"
+    },
+    {
+      "id": "loss antidilution",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "zero denominator rejected",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
