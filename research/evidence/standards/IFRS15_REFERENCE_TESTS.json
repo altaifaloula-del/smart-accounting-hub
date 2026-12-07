@@ -1,0 +1,56 @@
+{
+  "scope": "synthetic arithmetic, not application tests",
+  "assumptions": {
+    "REV01": "distinct goods SSP 15000 and service SSP 5000, price 12000, proportional allocation appropriate",
+    "REV02": "same contract",
+    "REV03": "12-month prepaid service evenly transferred, three months elapsed",
+    "REV04": "same contract remaining liability",
+    "REV05": "over-time criteria met, cost-to-cost faithful, no excluded costs, fixed price 1m",
+    "REV06": "same contract, unconditional billed receivable 350000, remaining earned amount conditional",
+    "REV07": "agent conclusion established independently, gross collection 10000 remittance 8500"
+  },
+  "cases": [
+    {
+      "id": "REV01",
+      "expected": 9000,
+      "actual": 9000,
+      "status": "PASS"
+    },
+    {
+      "id": "REV02",
+      "expected": 3000,
+      "actual": 3000,
+      "status": "PASS"
+    },
+    {
+      "id": "REV03",
+      "expected": 3000,
+      "actual": 3000,
+      "status": "PASS"
+    },
+    {
+      "id": "REV04",
+      "expected": 9000,
+      "actual": 9000,
+      "status": "PASS"
+    },
+    {
+      "id": "REV05",
+      "expected": 400000,
+      "actual": 400000,
+      "status": "PASS"
+    },
+    {
+      "id": "REV06",
+      "expected": 50000,
+      "actual": 50000,
+      "status": "PASS"
+    },
+    {
+      "id": "REV07",
+      "expected": 1500,
+      "actual": 1500,
+      "status": "PASS"
+    }
+  ]
+}
