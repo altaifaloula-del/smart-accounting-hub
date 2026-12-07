@@ -1,0 +1,65 @@
+{
+  "scope": "synthetic arithmetic and one simple conditional check",
+  "tests": [
+    {
+      "id": "opening",
+      "expected": 480000,
+      "actual": 480000,
+      "status": "PASS"
+    },
+    {
+      "id": "closing",
+      "expected": 550000,
+      "actual": 550000,
+      "status": "PASS"
+    },
+    {
+      "id": "gain",
+      "expected": 70000,
+      "actual": 70000,
+      "status": "PASS"
+    },
+    {
+      "id": "harvest",
+      "expected": 76000,
+      "actual": 76000,
+      "status": "PASS"
+    },
+    {
+      "id": "cost sold",
+      "expected": 45600,
+      "actual": 45600,
+      "status": "PASS"
+    },
+    {
+      "id": "inventory",
+      "expected": 30400,
+      "actual": 30400,
+      "status": "PASS"
+    },
+    {
+      "id": "revenue",
+      "expected": 60000,
+      "actual": 60000,
+      "status": "PASS"
+    },
+    {
+      "id": "gross profit",
+      "expected": 14400,
+      "actual": 14400,
+      "status": "PASS"
+    },
+    {
+      "id": "depreciation",
+      "expected": 20000,
+      "actual": 20000,
+      "status": "PASS"
+    },
+    {
+      "id": "grant unmet",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    }
+  ]
+}
