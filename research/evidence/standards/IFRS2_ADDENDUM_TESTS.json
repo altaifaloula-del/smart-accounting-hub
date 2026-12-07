@@ -1,0 +1,65 @@
+{
+  "scope": "supplement arithmetic",
+  "tests": [
+    {
+      "id": "A1",
+      "expected": 90000,
+      "actual": 90000,
+      "status": "PASS"
+    },
+    {
+      "id": "A2",
+      "expected": 168000,
+      "actual": 168000,
+      "status": "PASS"
+    },
+    {
+      "id": "A3",
+      "expected": 78000,
+      "actual": 78000,
+      "status": "PASS"
+    },
+    {
+      "id": "A4",
+      "expected": 240000,
+      "actual": 240000,
+      "status": "PASS"
+    },
+    {
+      "id": "A5",
+      "expected": 72000,
+      "actual": 72000,
+      "status": "PASS"
+    },
+    {
+      "id": "A6",
+      "expected": 40000,
+      "actual": 40000,
+      "status": "PASS"
+    },
+    {
+      "id": "A7",
+      "expected": 110000,
+      "actual": 110000,
+      "status": "PASS"
+    },
+    {
+      "id": "A8",
+      "expected": 70000,
+      "actual": 70000,
+      "status": "PASS"
+    },
+    {
+      "id": "A9",
+      "expected": 10000,
+      "actual": 10000,
+      "status": "PASS"
+    },
+    {
+      "id": "A10",
+      "expected": 20000,
+      "actual": 20000,
+      "status": "PASS"
+    }
+  ]
+}
