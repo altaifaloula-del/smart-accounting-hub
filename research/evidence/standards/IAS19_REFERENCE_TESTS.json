@@ -1,0 +1,63 @@
+{
+  "scope": "synthetic arithmetic only",
+  "assumptions": [
+    "eligible wage 10000, ordinary labor law, continuous service, no exceptions or special regimes",
+    "DBO rollforward unfunded plan, assumed actuarial loss 6000, service cost 15000, interest 5000, benefits paid 10000; not actuarial valuation"
+  ],
+  "tests": [
+    {
+      "id": "full 5",
+      "expected": 25000,
+      "actual": 25000,
+      "status": "PASS"
+    },
+    {
+      "id": "full 7",
+      "expected": 45000,
+      "actual": 45000,
+      "status": "PASS"
+    },
+    {
+      "id": "fraction",
+      "expected": 30000,
+      "actual": 30000,
+      "status": "PASS"
+    },
+    {
+      "id": "resign 2",
+      "expected": 3333.3333333333335,
+      "actual": 3333.333333333333,
+      "status": "PASS"
+    },
+    {
+      "id": "resign 5",
+      "expected": 8333.333333333334,
+      "actual": 8333.333333333332,
+      "status": "PASS"
+    },
+    {
+      "id": "resign 7",
+      "expected": 30000,
+      "actual": 30000,
+      "status": "PASS"
+    },
+    {
+      "id": "resign 10",
+      "expected": 75000,
+      "actual": 75000,
+      "status": "PASS"
+    },
+    {
+      "id": "resign below 2",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "DBO rollforward",
+      "expected": 116000,
+      "actual": 116000,
+      "status": "PASS"
+    }
+  ]
+}
