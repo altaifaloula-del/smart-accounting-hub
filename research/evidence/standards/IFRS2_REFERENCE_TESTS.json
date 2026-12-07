@@ -1,0 +1,65 @@
+{
+  "scope": "synthetic arithmetic only",
+  "tests": [
+    {
+      "id": "equity y1",
+      "expected": 30000,
+      "actual": 30000,
+      "status": "PASS"
+    },
+    {
+      "id": "equity y2 cumulative",
+      "expected": 56000,
+      "actual": 56000,
+      "status": "PASS"
+    },
+    {
+      "id": "equity y2 expense",
+      "expected": 26000,
+      "actual": 26000,
+      "status": "PASS"
+    },
+    {
+      "id": "equity final",
+      "expected": 80000,
+      "actual": 80000,
+      "status": "PASS"
+    },
+    {
+      "id": "equity y3 expense",
+      "expected": 24000,
+      "actual": 24000,
+      "status": "PASS"
+    },
+    {
+      "id": "cash y1",
+      "expected": 36000,
+      "actual": 36000,
+      "status": "PASS"
+    },
+    {
+      "id": "cash y2",
+      "expected": 84000,
+      "actual": 84000,
+      "status": "PASS"
+    },
+    {
+      "id": "cash y2 expense",
+      "expected": 48000,
+      "actual": 48000,
+      "status": "PASS"
+    },
+    {
+      "id": "cash final",
+      "expected": 128000,
+      "actual": 128000,
+      "status": "PASS"
+    },
+    {
+      "id": "cash y3 expense",
+      "expected": 44000,
+      "actual": 44000,
+      "status": "PASS"
+    }
+  ]
+}
