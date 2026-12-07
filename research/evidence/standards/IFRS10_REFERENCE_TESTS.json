@@ -1,0 +1,65 @@
+{
+  "scope": "Synthetic arithmetic only, not ERP tests",
+  "assumptions": [
+    "80% parent ownership; full year control; no tax or other adjustments",
+    "inventory sold internally for 100000 at cost 60000; 25% remains",
+    "PPE transfer 90000 carrying amount 60000 remaining life 5 years full year",
+    "loss of control: consideration 900000, retained interest fair value 200000, NCI carrying 150000, net assets including goodwill 1100000, no OCI"
+  ],
+  "tests": [
+    {
+      "id": "internal profit",
+      "expected": 10000,
+      "actual": 10000,
+      "status": "PASS"
+    },
+    {
+      "id": "external revenue",
+      "expected": 700000,
+      "actual": 700000,
+      "status": "PASS"
+    },
+    {
+      "id": "group profit",
+      "expected": 190000,
+      "actual": 190000,
+      "status": "PASS"
+    },
+    {
+      "id": "upstream NCI",
+      "expected": 14000,
+      "actual": 14000,
+      "status": "PASS"
+    },
+    {
+      "id": "downstream NCI",
+      "expected": 16000,
+      "actual": 16000,
+      "status": "PASS"
+    },
+    {
+      "id": "PPE excess depreciation",
+      "expected": 6000,
+      "actual": 6000,
+      "status": "PASS"
+    },
+    {
+      "id": "PPE remaining adjustment",
+      "expected": 24000,
+      "actual": 24000,
+      "status": "PASS"
+    },
+    {
+      "id": "loss of control before OCI",
+      "expected": 150000,
+      "actual": 150000,
+      "status": "PASS"
+    },
+    {
+      "id": "invalid inventory fraction",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
