@@ -1,0 +1,24 @@
+# G1.36 IFRS 1 — 2026-12-08
+PARTIAL: official 2024 excerpts inspected; current consolidated text and Saudi endorsement pending.
+- FTA-E1 | 7–8 | السياسات الموحدة وإصدار المعايير النافذ بنهاية أول فترة | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2024/issued/part-a/ifrs-1-first-time-adoption-of-international-financial-reporting-standards.pdf?bypass=on#page=6
+- FTA-E2 | 9 | أحكام الانتقال الخاصة | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2024/issued/part-a/ifrs-1-first-time-adoption-of-international-financial-reporting-standards.pdf?bypass=on#page=6
+- FTA-E3 | 10(a,b) | الاعتراف والاستبعاد | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2024/issued/part-a/ifrs-1-first-time-adoption-of-international-financial-reporting-standards.pdf?bypass=on#page=6
+- FTA-E4 | 10(c,d) | إعادة التصنيف والقياس | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2024/issued/part-a/ifrs-1-first-time-adoption-of-international-financial-reporting-standards.pdf?bypass=on#page=7
+- FTA-E5 | 11 | تسويات حقوق الملكية | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2024/issued/part-a/ifrs-1-first-time-adoption-of-international-financial-reporting-standards.pdf?bypass=on#page=7
+- FTA-E6 | 12–13 | الاستثناءات والإعفاءات | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2024/issued/part-a/ifrs-1-first-time-adoption-of-international-financial-reporting-standards.pdf?bypass=on#page=7
+- FTA-E7 | 14–15 | التقديرات وعدم استخدام المعرفة اللاحقة | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2024/issued/part-a/ifrs-1-first-time-adoption-of-international-financial-reporting-standards.pdf?bypass=on#page=7
+- FTA-E8 | 16–17 | ظروف تاريخ القياس | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2024/issued/part-a/ifrs-1-first-time-adoption-of-international-financial-reporting-standards.pdf?bypass=on#page=8
+- FTA-E9 | 18 | عدم القياس بالتماثل على الإعفاءات | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2024/issued/part-a/ifrs-1-first-time-adoption-of-international-financial-reporting-standards.pdf?bypass=on#page=8
+- FTA-E10 | 21 | ثلاث قوائم مركز مالي | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2024/issued/part-a/ifrs-1-first-time-adoption-of-international-financial-reporting-standards.pdf?bypass=on#page=8
+- FTA-E11 | 23–25 | تسويات حقوق الملكية والدخل والتدفقات | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2024/issued/part-a/ifrs-1-first-time-adoption-of-international-financial-reporting-standards.pdf?bypass=on#page=9
+- FTA-E12 | 26 | فصل الأخطاء عن تغير السياسات | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2024/issued/part-a/ifrs-1-first-time-adoption-of-international-financial-reporting-standards.pdf?bypass=on#page=9
+- FTA-E13 | 30 | إفصاح التكلفة المفترضة | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2024/issued/part-a/ifrs-1-first-time-adoption-of-international-financial-reporting-standards.pdf?bypass=on#page=10
+- FTA-E14 | D14–D15 | تكلفة الاستثمارات المفترضة | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2024/issued/part-a/ifrs-1-first-time-adoption-of-international-financial-reporting-standards.pdf?bypass=on#page=32
+## حالة تعليمية أصلية
+أول قوائم 31 ديسمبر 2027، مقارنة 2026، تحول 1 يناير 2026. أصول سابقة 2000000 والتزامات 1000000 وحقوق ملكية 1000000. معدات 800000 إلى تكلفة مفترضة 1000000 بافتراض أهلية D5 (نص D5 يحتاج مراجعة مباشرة). استبعاد مصروفات تأسيس مرسملة 60000، زيادة مخصص ECL 30000، إثبات التزام موظفين 80000، أصل حق استخدام والتزام إيجار 400000 لكل منهما بافتراض قياس صحيح، التزام ضريبي مؤجل 40000 بافتراض فرق مؤقت خاضع 200000 ومعدل 20% وعدم وجود آثار ضريبية أخرى. صافي تسوية الملكية -10000، الأصول 2510000، الالتزامات 1520000، الملكية 990000. جميع التسويات قبل التحول، مفترض أنها في الأرباح المبقاة. مثال مستقل للمقارنة: ربح سابق 200000 وإهلاك إضافي 20000 دون آثار ضريبية أو تعديلات أخرى، ربح IFRS 180000. لا يمثل تسوية مقارنة كاملة للحالة الأولى.
+## ضوابط
+نسخة أصلية غير قابلة للتعديل، سجل تسويات مدين ودائن، مصدر لكل رصيد، توثيق الإعفاءات، منع المعرفة اللاحقة، فصل الأخطاء، مطابقة حقوق الملكية، مراجعة الضرائب، اعتماد مستقل.
+## فجوات
+النص الكامل للملاحق B–E خصوصا D5 والإيجارات، IFRS18/19، الاعتماد السعودي، SOCPA، مراجعة بشرية. قرار IASB يوليو 2026 بشأن C5 مقترح لا نافذ: https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-july-2026/ . G0 BLOCKED.
+## سجل التغيير
+إضافة بحث وحالة وفحوص فقط دون تعديل الموقع أو نشر.
