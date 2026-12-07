@@ -1,0 +1,49 @@
+{
+  "scope": "synthetic arithmetic only",
+  "assumptions": [
+    "PPE01 restoration present value 15000, recognition conditions met",
+    "PPE02 zero residual, full year, two components",
+    "PPE03 available April 1, straight line",
+    "PPE04 net proceeds 65000",
+    "PPE05 decrease 30000, existing surplus 10000 same asset; expected OCI portion",
+    "INV06 necessary selling costs 200 incremental plus 100 nonincremental"
+  ],
+  "tests": [
+    {
+      "id": "PPE01",
+      "expected": 116000,
+      "actual": 116000,
+      "status": "PASS"
+    },
+    {
+      "id": "PPE02",
+      "expected": 20000,
+      "actual": 20000,
+      "status": "PASS"
+    },
+    {
+      "id": "PPE03",
+      "expected": 15000,
+      "actual": 15000,
+      "status": "PASS"
+    },
+    {
+      "id": "PPE04",
+      "expected": 5000,
+      "actual": 5000,
+      "status": "PASS"
+    },
+    {
+      "id": "PPE05",
+      "expected": 10000,
+      "actual": 10000,
+      "status": "PASS"
+    },
+    {
+      "id": "INV06",
+      "expected": 8700,
+      "actual": 8700,
+      "status": "PASS"
+    }
+  ]
+}
