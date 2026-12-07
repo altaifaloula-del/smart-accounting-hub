@@ -1,0 +1,116 @@
+{
+  "scope": "synthetic arithmetic only",
+  "inputs": [
+    [
+      "A",
+      400,
+      100,
+      80,
+      400
+    ],
+    [
+      "B",
+      200,
+      50,
+      -60,
+      200
+    ],
+    [
+      "C",
+      90,
+      0,
+      5,
+      90
+    ],
+    [
+      "D",
+      80,
+      0,
+      5,
+      80
+    ],
+    [
+      "E",
+      80,
+      0,
+      5,
+      80
+    ],
+    [
+      "F",
+      80,
+      0,
+      5,
+      80
+    ],
+    [
+      "G",
+      70,
+      0,
+      0,
+      70
+    ]
+  ],
+  "tests": [
+    {
+      "id": "revenue threshold",
+      "expected": 115,
+      "actual": 115,
+      "status": "PASS"
+    },
+    {
+      "id": "profit threshold",
+      "expected": 10,
+      "actual": 10,
+      "status": "PASS"
+    },
+    {
+      "id": "asset threshold",
+      "expected": 100,
+      "actual": 100,
+      "status": "PASS"
+    },
+    {
+      "id": "initial segments",
+      "expected": "A,B",
+      "actual": "A,B",
+      "status": "PASS"
+    },
+    {
+      "id": "initial coverage",
+      "expected": 60,
+      "actual": 60,
+      "status": "PASS"
+    },
+    {
+      "id": "after C",
+      "expected": 69,
+      "actual": 69,
+      "status": "PASS"
+    },
+    {
+      "id": "after D",
+      "expected": 77,
+      "actual": 77,
+      "status": "PASS"
+    },
+    {
+      "id": "revenue reconciliation",
+      "expected": 1000,
+      "actual": 1000,
+      "status": "PASS"
+    },
+    {
+      "id": "profit reconciliation",
+      "expected": 30,
+      "actual": 30,
+      "status": "PASS"
+    },
+    {
+      "id": "customer threshold",
+      "expected": 100,
+      "actual": 100,
+      "status": "PASS"
+    }
+  ]
+}
