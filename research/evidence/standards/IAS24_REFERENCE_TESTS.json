@@ -1,0 +1,53 @@
+{
+  "scope": "synthetic reference arithmetic and simple filters; not ERP tests",
+  "tests": [
+    {
+      "id": "KMP total",
+      "expected": 690000,
+      "actual": 690000,
+      "status": "PASS"
+    },
+    {
+      "id": "receivable closing",
+      "expected": 150000,
+      "actual": 150000,
+      "status": "PASS"
+    },
+    {
+      "id": "net receivable",
+      "expected": 135000,
+      "actual": 135000,
+      "status": "PASS"
+    },
+    {
+      "id": "allowance movement",
+      "expected": 10000,
+      "actual": 10000,
+      "status": "PASS"
+    },
+    {
+      "id": "purchase payable",
+      "expected": 90000,
+      "actual": 90000,
+      "status": "PASS"
+    },
+    {
+      "id": "sales concentration percent",
+      "expected": 15,
+      "actual": 15,
+      "status": "PASS"
+    },
+    {
+      "id": "zero price service recorded",
+      "expected": 1,
+      "actual": 1,
+      "status": "PASS"
+    },
+    {
+      "id": "negative compensation rejected",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
