@@ -1,0 +1,53 @@
+{
+  "scope": "synthetic arithmetic only; not engine tests",
+  "assumptions": [
+    "1000 assurance warranty units, mutually exclusive minor 8% cost250 and major 2% cost1000",
+    "onerous contract remaining benefits90000, directly related costs120000, exit penalty20000, prior impairment assessed",
+    "discount 5%, settlement100000 after 3 years",
+    "reimbursement virtually certain on settlement; cap at provision"
+  ],
+  "tests": [
+    {
+      "id": "warranty",
+      "expected": 40000,
+      "actual": 40000,
+      "status": "PASS"
+    },
+    {
+      "id": "onerous",
+      "expected": 20000,
+      "actual": 20000,
+      "status": "PASS"
+    },
+    {
+      "id": "profitable contract",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "PV",
+      "expected": 86383.759853,
+      "actual": 86383.7598531476,
+      "status": "PASS"
+    },
+    {
+      "id": "unwind",
+      "expected": 4319.187993,
+      "actual": 4319.18799265738,
+      "status": "PASS"
+    },
+    {
+      "id": "rollforward",
+      "expected": 85000,
+      "actual": 85000,
+      "status": "PASS"
+    },
+    {
+      "id": "reimbursement cap",
+      "expected": 50000,
+      "actual": 50000,
+      "status": "PASS"
+    }
+  ]
+}
