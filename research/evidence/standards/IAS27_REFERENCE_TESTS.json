@@ -1,0 +1,65 @@
+{
+  "scope": "synthetic arithmetic and simple validation; cost carrying is a constant check",
+  "tests": [
+    {
+      "id": "cost carrying",
+      "expected": 800000,
+      "actual": 800000,
+      "status": "PASS"
+    },
+    {
+      "id": "dividend",
+      "expected": 40000,
+      "actual": 40000,
+      "status": "PASS"
+    },
+    {
+      "id": "equity profit",
+      "expected": 120000,
+      "actual": 120000,
+      "status": "PASS"
+    },
+    {
+      "id": "equity OCI",
+      "expected": 16000,
+      "actual": 16000,
+      "status": "PASS"
+    },
+    {
+      "id": "equity closing",
+      "expected": 896000,
+      "actual": 896000,
+      "status": "PASS"
+    },
+    {
+      "id": "FVTPL gain",
+      "expected": 100000,
+      "actual": 100000,
+      "status": "PASS"
+    },
+    {
+      "id": "FVTPL income",
+      "expected": 140000,
+      "actual": 140000,
+      "status": "PASS"
+    },
+    {
+      "id": "impairment",
+      "expected": 100000,
+      "actual": 100000,
+      "status": "PASS"
+    },
+    {
+      "id": "NCI profit",
+      "expected": 30000,
+      "actual": 30000,
+      "status": "PASS"
+    },
+    {
+      "id": "invalid ownership rejected",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
