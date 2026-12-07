@@ -1,0 +1,64 @@
+{
+  "scope": "synthetic arithmetic only; not application tests",
+  "assumptions": [
+    "contractual allocation 60% per item in JO example; external revenue only; no tax",
+    "JV has joint control despite 60% ownership; no other adjustments",
+    "45% separate contractual allocation example"
+  ],
+  "tests": [
+    {
+      "id": "assets",
+      "expected": 600000,
+      "actual": 600000,
+      "status": "PASS"
+    },
+    {
+      "id": "liabilities",
+      "expected": 240000,
+      "actual": 240000,
+      "status": "PASS"
+    },
+    {
+      "id": "revenue",
+      "expected": 480000,
+      "actual": 480000,
+      "status": "PASS"
+    },
+    {
+      "id": "expense",
+      "expected": 300000,
+      "actual": 300000,
+      "status": "PASS"
+    },
+    {
+      "id": "profit",
+      "expected": 180000,
+      "actual": 180000,
+      "status": "PASS"
+    },
+    {
+      "id": "JV closing",
+      "expected": 660000,
+      "actual": 660000,
+      "status": "PASS"
+    },
+    {
+      "id": "distinct contractual allocations",
+      "expected": 450000,
+      "actual": 450000,
+      "status": "PASS"
+    },
+    {
+      "id": "zero share",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "invalid share",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
