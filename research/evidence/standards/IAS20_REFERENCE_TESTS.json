@@ -1,0 +1,65 @@
+{
+  "scope": "synthetic arithmetic only",
+  "tests": [
+    {
+      "id": "gross depreciation",
+      "expected": 100000,
+      "actual": 100000,
+      "status": "PASS"
+    },
+    {
+      "id": "grant release",
+      "expected": 20000,
+      "actual": 20000,
+      "status": "PASS"
+    },
+    {
+      "id": "net expense",
+      "expected": 80000,
+      "actual": 80000,
+      "status": "PASS"
+    },
+    {
+      "id": "net depreciation",
+      "expected": 80000,
+      "actual": 80000,
+      "status": "PASS"
+    },
+    {
+      "id": "deferred balance year2",
+      "expected": 60000,
+      "actual": 60000,
+      "status": "PASS"
+    },
+    {
+      "id": "income grant",
+      "expected": 30000,
+      "actual": 30000,
+      "status": "PASS"
+    },
+    {
+      "id": "loan PV",
+      "expected": 863837.6,
+      "actual": 863837.6,
+      "status": "PASS"
+    },
+    {
+      "id": "loan benefit",
+      "expected": 136162.4,
+      "actual": 136162.4,
+      "status": "PASS"
+    },
+    {
+      "id": "year1 interest",
+      "expected": 43191.88,
+      "actual": 43191.88,
+      "status": "PASS"
+    },
+    {
+      "id": "repayment excess",
+      "expected": 15000,
+      "actual": 15000,
+      "status": "PASS"
+    }
+  ]
+}
