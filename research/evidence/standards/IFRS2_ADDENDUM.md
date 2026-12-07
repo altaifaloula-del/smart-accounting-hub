@@ -1,0 +1,6 @@
+# G1.37 — IFRS2 supplement to G1.31
+PARTIAL. Existing evidence preserved; no new unique standard. Official overview and 2008/2016 announcements reviewed again. Historical staff paper paragraph 11 reference: https://www.ifrs.org/content/dam/ifrs/meetings/2014/february/iasb/ifrs-ic-issues/ap12f-share-based-payment-modifications.pdf#page=5 . Not authoritative itself.
+حالة ملكية: 100 موظف × 1000 خيار × 3 ريال، خدمة 3 سنوات، 90 ثم 84 ثم 80 مستحقا. تراكمي 90000،168000،240000؛ سنوي 90000،78000،72000. مدين مصروف دائن ملكية.
+حالة نقدية: 10000 حق، سنتان، القيمة 8 ثم 11 ثم 12 عند السداد اللاحق. التزام 40000 ثم 110000، مصروف 40000 ثم 70000 ثم 10000، سداد 120000. 
+تعديل مفيد مستقل: 10000 خيار × زيادة قيمة 2 = 20000، توزع على الفترة المتبقية بافتراض استمرار شروط الخدمة. الإلغاء يختلف عن فشل شرط الخدمة. يحتاج تحقق مباشر من B42–B44 و28. 
+ضوابط: سجل المنح والموافقات، تحديث العدد، تقييم مستقل، إعادة قياس النقدي، منع ازدواج المصروف. النص الكامل والاعتماد السعودي والمراجعة البشرية معلقة. G0 BLOCKED. لا نشر. سجل التغيير: إضافة ملحق دون استبدال G1.31.
