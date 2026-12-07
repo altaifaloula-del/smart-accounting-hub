@@ -1,0 +1,41 @@
+{
+  "scope": "synthetic arithmetic only; not valuation or application tests",
+  "assumptions": [
+    "FV model, no tax",
+    "cost model building only, zero residual, full year",
+    "constant stabilised NOI and assumed market cap rate, not verified market valuation",
+    "net disposal proceeds"
+  ],
+  "tests": [
+    {
+      "id": "FV gain",
+      "expected": 200000,
+      "actual": 200000,
+      "status": "PASS"
+    },
+    {
+      "id": "cost model depreciation",
+      "expected": 50000,
+      "actual": 50000,
+      "status": "PASS"
+    },
+    {
+      "id": "income capitalization",
+      "expected": 2000000,
+      "actual": 2000000,
+      "status": "PASS"
+    },
+    {
+      "id": "sensitivity 10%",
+      "expected": 1600000,
+      "actual": 1600000,
+      "status": "PASS"
+    },
+    {
+      "id": "disposal net gain",
+      "expected": 90000,
+      "actual": 90000,
+      "status": "PASS"
+    }
+  ]
+}
