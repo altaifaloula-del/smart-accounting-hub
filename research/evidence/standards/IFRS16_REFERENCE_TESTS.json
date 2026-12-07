@@ -1,0 +1,75 @@
+{
+  "scope": "synthetic arithmetic only",
+  "assumptions": [
+    "three annual end-year payments 100000, assumed 5% discount rate, no purchase option",
+    "eligible initial direct costs 10000, straight line three years zero residual",
+    "sale at fair value 1000000, carrying 800000, retained rights 40%, market terms and IFRS15 sale established"
+  ],
+  "schedule": [
+    {
+      "year": 1,
+      "opening": 272324.80293704785,
+      "interest": 13616.240146852393,
+      "payment": 100000,
+      "closing": 185941.04308390024
+    },
+    {
+      "year": 2,
+      "opening": 185941.04308390024,
+      "interest": 9297.052154195013,
+      "payment": 100000,
+      "closing": 95238.09523809524
+    },
+    {
+      "year": 3,
+      "opening": 95238.09523809524,
+      "interest": 4761.904761904762,
+      "payment": 100000,
+      "closing": 0
+    }
+  ],
+  "tests": [
+    {
+      "id": "PV",
+      "expected": 272324.802937,
+      "actual": 272324.80293704785,
+      "status": "PASS"
+    },
+    {
+      "id": "interest1",
+      "expected": 13616.240147,
+      "actual": 13616.240146852393,
+      "status": "PASS"
+    },
+    {
+      "id": "closing1",
+      "expected": 185941.043084,
+      "actual": 185941.04308390024,
+      "status": "PASS"
+    },
+    {
+      "id": "closing3",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "ROU",
+      "expected": 282324.802937,
+      "actual": 282324.80293704785,
+      "status": "PASS"
+    },
+    {
+      "id": "depreciation",
+      "expected": 94108.267646,
+      "actual": 94108.26764568262,
+      "status": "PASS"
+    },
+    {
+      "id": "sale leaseback gain",
+      "expected": 120000,
+      "actual": 120000,
+      "status": "PASS"
+    }
+  ]
+}
