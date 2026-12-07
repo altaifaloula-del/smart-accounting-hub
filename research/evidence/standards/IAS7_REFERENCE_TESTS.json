@@ -1,0 +1,59 @@
+{
+  "scope": "synthetic arithmetic only, not ERP tests",
+  "tests": [
+    {
+      "id": "direct CFO",
+      "expected": 150000,
+      "actual": 150000,
+      "status": "PASS"
+    },
+    {
+      "id": "indirect CFO",
+      "expected": 150000,
+      "actual": 150000,
+      "status": "PASS"
+    },
+    {
+      "id": "methods reconcile",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "CFI",
+      "expected": -100000,
+      "actual": -100000,
+      "status": "PASS"
+    },
+    {
+      "id": "CFF",
+      "expected": 40000,
+      "actual": 40000,
+      "status": "PASS"
+    },
+    {
+      "id": "closing cash",
+      "expected": 190000,
+      "actual": 190000,
+      "status": "PASS"
+    },
+    {
+      "id": "financing liability rollforward",
+      "expected": 260000,
+      "actual": 260000,
+      "status": "PASS"
+    },
+    {
+      "id": "FX separate reconciliation",
+      "expected": 195000,
+      "actual": 195000,
+      "status": "PASS"
+    },
+    {
+      "id": "noncash lease excluded",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    }
+  ]
+}
