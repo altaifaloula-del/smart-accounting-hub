@@ -1,0 +1,64 @@
+{
+  "scope": "synthetic arithmetic, not application tests",
+  "assumptions": [
+    "30% ownership and significant influence throughout; no tax, fair value depreciation or other adjustments",
+    "loss case has no long-term interests or legal/constructive obligations",
+    "disposal case loses significant influence and no OCI adjustment"
+  ],
+  "tests": [
+    {
+      "id": "profit share",
+      "expected": 60000,
+      "actual": 60000,
+      "status": "PASS"
+    },
+    {
+      "id": "distribution share",
+      "expected": 15000,
+      "actual": 15000,
+      "status": "PASS"
+    },
+    {
+      "id": "OCI share",
+      "expected": 6000,
+      "actual": 6000,
+      "status": "PASS"
+    },
+    {
+      "id": "closing investment",
+      "expected": 351000,
+      "actual": 351000,
+      "status": "PASS"
+    },
+    {
+      "id": "loss recognised",
+      "expected": 40000,
+      "actual": 40000,
+      "status": "PASS"
+    },
+    {
+      "id": "unrecognised loss",
+      "expected": 20000,
+      "actual": 20000,
+      "status": "PASS"
+    },
+    {
+      "id": "profit resumption",
+      "expected": 10000,
+      "actual": 10000,
+      "status": "PASS"
+    },
+    {
+      "id": "disposal before OCI",
+      "expected": 50000,
+      "actual": 50000,
+      "status": "PASS"
+    },
+    {
+      "id": "invalid share",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
