@@ -1,0 +1,64 @@
+{
+  "scope": "synthetic reference calculations, not production tests",
+  "assumptions": [
+    "20% illustrative applicable rate",
+    "no recognition exceptions; DTA recoverability established except capped case",
+    "current tax example accounting profit200000, permanent disallowance20000, excess tax depreciation40000, deductible-on-payment provision10000; separate tax expense example assumes opening deferred balances zero and all movements in P&L"
+  ],
+  "tests": [
+    {
+      "id": "asset DTL",
+      "expected": 8000,
+      "actual": 8000,
+      "status": "PASS"
+    },
+    {
+      "id": "liability DTA",
+      "expected": 6000,
+      "actual": 6000,
+      "status": "PASS"
+    },
+    {
+      "id": "asset DTA",
+      "expected": 4000,
+      "actual": 4000,
+      "status": "PASS"
+    },
+    {
+      "id": "liability DTL",
+      "expected": 2000,
+      "actual": 2000,
+      "status": "PASS"
+    },
+    {
+      "id": "recoverability cap",
+      "expected": 4000,
+      "actual": 4000,
+      "status": "PASS"
+    },
+    {
+      "id": "zero difference",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "current tax",
+      "expected": 38000,
+      "actual": 38000,
+      "status": "PASS"
+    },
+    {
+      "id": "tax expense",
+      "expected": 40000,
+      "actual": 40000,
+      "status": "PASS"
+    },
+    {
+      "id": "invalid rate rejected",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
