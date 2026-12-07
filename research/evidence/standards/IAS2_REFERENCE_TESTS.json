@@ -1,0 +1,84 @@
+{
+  "scope": "original synthetic arithmetic reference cases, not application tests",
+  "review": "PENDING",
+  "tests": [
+    {
+      "id": "INV-T01",
+      "paragraph": 11,
+      "input": {
+        "purchase": 10000,
+        "discount": 1000,
+        "freight": 500,
+        "recoverableTax": 1350
+      },
+      "expected": 9500,
+      "actual": 9500,
+      "status": "PASS"
+    },
+    {
+      "id": "INV-T02",
+      "paragraph": 25,
+      "input": {
+        "lots": [
+          [
+            100,
+            10
+          ],
+          [
+            100,
+            14
+          ]
+        ],
+        "sold": 120
+      },
+      "expected": 1280,
+      "actual": 1280,
+      "status": "PASS"
+    },
+    {
+      "id": "INV-T03",
+      "paragraph": 25,
+      "input": {
+        "lots": [
+          [
+            100,
+            10
+          ],
+          [
+            100,
+            14
+          ]
+        ],
+        "sold": 120
+      },
+      "expected": 1440,
+      "actual": 1440,
+      "status": "PASS"
+    },
+    {
+      "id": "INV-T04",
+      "paragraph": 9,
+      "input": {
+        "cost": 10000,
+        "selling": 9500,
+        "completion": 500,
+        "sellingCosts": 300
+      },
+      "expected": 8700,
+      "actual": 8700,
+      "status": "PASS"
+    },
+    {
+      "id": "INV-T05",
+      "paragraph": 34,
+      "input": {
+        "cost": 10000,
+        "carrying": 8700,
+        "newNRV": 11000
+      },
+      "expected": 1300,
+      "actual": 1300,
+      "status": "PASS"
+    }
+  ]
+}
