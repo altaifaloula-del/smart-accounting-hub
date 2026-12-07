@@ -1,0 +1,65 @@
+{
+  "scope": "synthetic arithmetic only",
+  "tests": [
+    {
+      "id": "net sale value",
+      "expected": 430000,
+      "actual": 430000,
+      "status": "PASS"
+    },
+    {
+      "id": "initial measurement",
+      "expected": 430000,
+      "actual": 430000,
+      "status": "PASS"
+    },
+    {
+      "id": "impairment",
+      "expected": 70000,
+      "actual": 70000,
+      "status": "PASS"
+    },
+    {
+      "id": "no initial uplift",
+      "expected": 500000,
+      "actual": 500000,
+      "status": "PASS"
+    },
+    {
+      "id": "group net assets",
+      "expected": 800000,
+      "actual": 800000,
+      "status": "PASS"
+    },
+    {
+      "id": "group impairment",
+      "expected": 50000,
+      "actual": 50000,
+      "status": "PASS"
+    },
+    {
+      "id": "return to use",
+      "expected": 460000,
+      "actual": 460000,
+      "status": "PASS"
+    },
+    {
+      "id": "discontinued net loss",
+      "expected": -24000,
+      "actual": -24000,
+      "status": "PASS"
+    },
+    {
+      "id": "total profit",
+      "expected": 176000,
+      "actual": 176000,
+      "status": "PASS"
+    },
+    {
+      "id": "invalid inputs",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
