@@ -1,0 +1,65 @@
+{
+  "scope": "synthetic arithmetic only",
+  "tests": [
+    {
+      "id": "FCF",
+      "expected": -200000,
+      "actual": -200000,
+      "status": "PASS"
+    },
+    {
+      "id": "CSM",
+      "expected": 200000,
+      "actual": 200000,
+      "status": "PASS"
+    },
+    {
+      "id": "initial net",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "onerous loss",
+      "expected": 100000,
+      "actual": 100000,
+      "status": "PASS"
+    },
+    {
+      "id": "CSM release",
+      "expected": 80000,
+      "actual": 80000,
+      "status": "PASS"
+    },
+    {
+      "id": "CSM remaining",
+      "expected": 120000,
+      "actual": 120000,
+      "status": "PASS"
+    },
+    {
+      "id": "PAA revenue",
+      "expected": 300000,
+      "actual": 300000,
+      "status": "PASS"
+    },
+    {
+      "id": "PAA LRC",
+      "expected": 900000,
+      "actual": 900000,
+      "status": "PASS"
+    },
+    {
+      "id": "LIC",
+      "expected": 160000,
+      "actual": 160000,
+      "status": "PASS"
+    },
+    {
+      "id": "service result",
+      "expected": 60000,
+      "actual": 60000,
+      "status": "PASS"
+    }
+  ]
+}
