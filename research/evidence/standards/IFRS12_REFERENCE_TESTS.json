@@ -1,0 +1,53 @@
+{
+  "scope": "synthetic arithmetic and prototype checklist logic only; not application tests",
+  "tests": [
+    {
+      "id": "missing evidence",
+      "expected": false,
+      "actual": false,
+      "status": "PASS"
+    },
+    {
+      "id": "unknown applicability blocks",
+      "expected": false,
+      "actual": false,
+      "status": "PASS"
+    },
+    {
+      "id": "approved NA",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "two gaps",
+      "expected": 2,
+      "actual": 2,
+      "status": "PASS"
+    },
+    {
+      "id": "net assets",
+      "expected": 900000,
+      "actual": 900000,
+      "status": "PASS"
+    },
+    {
+      "id": "NCI dividends",
+      "expected": 20000,
+      "actual": 20000,
+      "status": "PASS"
+    },
+    {
+      "id": "maximum exposure example",
+      "expected": 450000,
+      "actual": 450000,
+      "status": "PASS"
+    },
+    {
+      "id": "invalid status",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
