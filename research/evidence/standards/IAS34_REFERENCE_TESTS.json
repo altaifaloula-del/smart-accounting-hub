@@ -1,0 +1,59 @@
+{
+  "scope": "synthetic arithmetic only; no application tests",
+  "tests": [
+    {
+      "id": "Q2 revenue",
+      "expected": 150000,
+      "actual": 150000,
+      "status": "PASS"
+    },
+    {
+      "id": "Q3 revenue",
+      "expected": 450000,
+      "actual": 450000,
+      "status": "PASS"
+    },
+    {
+      "id": "Q3 profit",
+      "expected": 90000,
+      "actual": 90000,
+      "status": "PASS"
+    },
+    {
+      "id": "Q1 tax",
+      "expected": 20000,
+      "actual": 20000,
+      "status": "PASS"
+    },
+    {
+      "id": "H1 tax revised",
+      "expected": 60000,
+      "actual": 60000,
+      "status": "PASS"
+    },
+    {
+      "id": "Q2 tax catchup",
+      "expected": 40000,
+      "actual": 40000,
+      "status": "PASS"
+    },
+    {
+      "id": "annual reconciliation",
+      "expected": 1000000,
+      "actual": 1000000,
+      "status": "PASS"
+    },
+    {
+      "id": "Q2 growth percent",
+      "expected": 25,
+      "actual": 25,
+      "status": "PASS"
+    },
+    {
+      "id": "negative quarter valid",
+      "expected": -10000,
+      "actual": -10000,
+      "status": "PASS"
+    }
+  ]
+}
