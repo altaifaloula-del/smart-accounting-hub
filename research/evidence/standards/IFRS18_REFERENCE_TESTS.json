@@ -1,0 +1,59 @@
+{
+  "scope": "synthetic arithmetic only; no application tests",
+  "tests": [
+    {
+      "id": "operating",
+      "expected": 200000,
+      "actual": 200000,
+      "status": "PASS"
+    },
+    {
+      "id": "before financing",
+      "expected": 220000,
+      "actual": 220000,
+      "status": "PASS"
+    },
+    {
+      "id": "before tax",
+      "expected": 190000,
+      "actual": 190000,
+      "status": "PASS"
+    },
+    {
+      "id": "net",
+      "expected": 152000,
+      "actual": 152000,
+      "status": "PASS"
+    },
+    {
+      "id": "adjusted operating",
+      "expected": 225000,
+      "actual": 225000,
+      "status": "PASS"
+    },
+    {
+      "id": "MPM tax effect",
+      "expected": 5000,
+      "actual": 5000,
+      "status": "PASS"
+    },
+    {
+      "id": "MPM NCI effect",
+      "expected": 4000,
+      "actual": 4000,
+      "status": "PASS"
+    },
+    {
+      "id": "operating loss",
+      "expected": -50000,
+      "actual": -50000,
+      "status": "PASS"
+    },
+    {
+      "id": "invalid",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
