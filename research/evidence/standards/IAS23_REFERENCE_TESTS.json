@@ -1,0 +1,58 @@
+{
+  "scope": "synthetic arithmetic checks; not application tests",
+  "assumptions": [
+    "specific borrowing costs 80000 during eligible period, temporary investment income 15000",
+    "general loans outstanding full year 2m at 6%, 1m at 9%; expenditures 1m January and 1m July; active construction full year",
+    "six active months example separate, constant annual interest 80000, no investment income"
+  ],
+  "tests": [
+    {
+      "id": "specific net",
+      "expected": 65000,
+      "actual": 65000,
+      "status": "PASS"
+    },
+    {
+      "id": "weighted rate",
+      "expected": 0.07,
+      "actual": 0.07,
+      "status": "PASS"
+    },
+    {
+      "id": "weighted expenditure",
+      "expected": 1500000,
+      "actual": 1500000,
+      "status": "PASS"
+    },
+    {
+      "id": "general capitalization",
+      "expected": 105000,
+      "actual": 105000.00000000001,
+      "status": "PASS"
+    },
+    {
+      "id": "cost ceiling",
+      "expected": 210000,
+      "actual": 210000,
+      "status": "PASS"
+    },
+    {
+      "id": "zero expenditure",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "six active months",
+      "expected": 40000,
+      "actual": 40000,
+      "status": "PASS"
+    },
+    {
+      "id": "invalid loan rejected",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
