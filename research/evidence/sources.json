@@ -1,0 +1,62 @@
+[
+  {
+    "id": "EV-001",
+    "issuer": "SOCPA",
+    "url": "https://socpa.org.sa/getattachment/2633db66-9570-45f1-9992-93a6dc00c0fb/zamalah-01-01-2025.pdf.aspx?lang=ar-SA#page=4",
+    "locator": "ص4",
+    "claim": "نطاق الدورة المحاسبية وعناصر القوائم",
+    "status": "PARTIAL",
+    "accessed": "2026-12-08",
+    "verification": "official search excerpt",
+    "review": "PENDING",
+    "rights": "link and original paraphrase only"
+  },
+  {
+    "id": "EV-002",
+    "issuer": "SOCPA",
+    "url": "https://www.socpa.org.sa/Low-Performing#page=3",
+    "locator": "ص3",
+    "claim": "موضوعات الأداء المنخفض 2024",
+    "status": "PARTIAL",
+    "accessed": "2026-12-08",
+    "verification": "official search excerpt",
+    "review": "PENDING",
+    "rights": "link and original paraphrase only"
+  },
+  {
+    "id": "EV-003",
+    "issuer": "IFAC",
+    "url": "https://education.ifac.org/part/ies-2",
+    "locator": "5–7، مجال أ",
+    "claim": "الكفاءة الفنية ونتائج التعلم؛ سريان يوليو 2026",
+    "status": "PARTIAL",
+    "accessed": "2026-12-08",
+    "verification": "official search excerpt",
+    "review": "PENDING",
+    "rights": "link and original paraphrase only"
+  },
+  {
+    "id": "EV-004",
+    "issuer": "IFRS",
+    "url": "https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2025/issued/part-a/ifrs-18-presentation-and-disclosure-in-financial-statements.pdf?bypass=on#page=74",
+    "locator": "C1–C3",
+    "claim": "السريان الدولي والانتقال",
+    "status": "PARTIAL",
+    "accessed": "2026-12-08",
+    "verification": "official search excerpt",
+    "review": "PENDING",
+    "rights": "link and original paraphrase only"
+  },
+  {
+    "id": "EV-005",
+    "issuer": "IFRS",
+    "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/",
+    "locator": "ملخص المعيار",
+    "claim": "استبدال IAS 1 والمجاميع الفرعية",
+    "status": "PARTIAL",
+    "accessed": "2026-12-08",
+    "verification": "official search excerpt",
+    "review": "PENDING",
+    "rights": "link and original paraphrase only"
+  }
+]
