@@ -1,0 +1,56 @@
+{
+  "scope": "synthetic arithmetic, not application tests",
+  "assumptions": {
+    "INT01": "research 30000 expensed, eligible development 80000 after criteria; arithmetic identity only",
+    "INT02": "80000 finite life 4 years zero residual full year",
+    "IMP01": "carrying 120000 VIU 100000 FVLCD 95000",
+    "IMP02": "CGU loss 25000 goodwill 15000",
+    "IMP03": "recoverable 90000 no-impairment carrying 80000 current 70000",
+    "IMP04": "goodwill reversal prohibited; constant check only",
+    "IMP05": "one end-year cash flow 110000 discount 10%, no other cash flows"
+  },
+  "tests": [
+    {
+      "id": "INT01",
+      "expected": 80000,
+      "actual": 80000,
+      "status": "PASS"
+    },
+    {
+      "id": "INT02",
+      "expected": 20000,
+      "actual": 20000,
+      "status": "PASS"
+    },
+    {
+      "id": "IMP01",
+      "expected": 20000,
+      "actual": 20000,
+      "status": "PASS"
+    },
+    {
+      "id": "IMP02",
+      "expected": 15000,
+      "actual": 15000,
+      "status": "PASS"
+    },
+    {
+      "id": "IMP03",
+      "expected": 10000,
+      "actual": 10000,
+      "status": "PASS"
+    },
+    {
+      "id": "IMP04",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "IMP05",
+      "expected": 100000,
+      "actual": 99999.99999999999,
+      "status": "PASS"
+    }
+  ]
+}
