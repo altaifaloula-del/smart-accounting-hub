@@ -1,0 +1,53 @@
+{
+  "scope": "synthetic arithmetic and date comparisons; not application tests",
+  "tests": [
+    {
+      "id": "receivable additional ECL",
+      "expected": 70000,
+      "actual": 70000,
+      "status": "PASS"
+    },
+    {
+      "id": "litigation additional provision",
+      "expected": 40000,
+      "actual": 40000,
+      "status": "PASS"
+    },
+    {
+      "id": "provision reversal",
+      "expected": -20000,
+      "actual": -20000,
+      "status": "PASS"
+    },
+    {
+      "id": "inventory write-down",
+      "expected": 15000,
+      "actual": 15000,
+      "status": "PASS"
+    },
+    {
+      "id": "integrated adjusted profit",
+      "expected": 375000,
+      "actual": 375000,
+      "status": "PASS"
+    },
+    {
+      "id": "event before authorisation",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "event after authorisation",
+      "expected": false,
+      "actual": false,
+      "status": "PASS"
+    },
+    {
+      "id": "invalid provision rejected",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
