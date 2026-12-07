@@ -1,0 +1,71 @@
+{
+  "scope": "synthetic arithmetic only; not application or compliance tests",
+  "assumptions": [
+    "receivables eligible for lifetime ECL simplified approach; rates hypothetical, assumed forward-looking adjusted",
+    "existing allowance 6000",
+    "zero coupon two-year instrument redemption 110000 effective rate 10%, no fees or impairment",
+    "one-year shortfall scenario probabilities 80/20, original EIR 10%"
+  ],
+  "buckets": [
+    [
+      100000,
+      0.01
+    ],
+    [
+      50000,
+      0.03
+    ],
+    [
+      30000,
+      0.08
+    ],
+    [
+      20000,
+      0.25
+    ]
+  ],
+  "tests": [
+    {
+      "id": "ECL",
+      "expected": 9900,
+      "actual": 9900,
+      "status": "PASS"
+    },
+    {
+      "id": "adjustment",
+      "expected": 3900,
+      "actual": 3900,
+      "status": "PASS"
+    },
+    {
+      "id": "net receivables",
+      "expected": 190100,
+      "actual": 190100,
+      "status": "PASS"
+    },
+    {
+      "id": "initial PV",
+      "expected": 90909.090909,
+      "actual": 90909.0909090909,
+      "status": "PASS"
+    },
+    {
+      "id": "interest year1",
+      "expected": 9090.909091,
+      "actual": 9090.90909090909,
+      "status": "PASS"
+    },
+    {
+      "id": "maturity",
+      "expected": 110000,
+      "actual": 110000,
+      "status": "PASS"
+    },
+    {
+      "id": "weighted discounted shortfall",
+      "expected": 2000,
+      "actual": 1999.9999999999998,
+      "status": "PASS"
+    }
+  ]
+}
