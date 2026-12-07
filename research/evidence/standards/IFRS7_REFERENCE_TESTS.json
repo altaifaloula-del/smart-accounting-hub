@@ -1,0 +1,65 @@
+{
+  "scope": "synthetic arithmetic only",
+  "tests": [
+    {
+      "id": "ECL",
+      "expected": 13000,
+      "actual": 13000,
+      "status": "PASS"
+    },
+    {
+      "id": "net receivables",
+      "expected": 487000,
+      "actual": 487000,
+      "status": "PASS"
+    },
+    {
+      "id": "closing allowance",
+      "expected": 13000,
+      "actual": 13000,
+      "status": "PASS"
+    },
+    {
+      "id": "concentration percent",
+      "expected": 40,
+      "actual": 40,
+      "status": "PASS"
+    },
+    {
+      "id": "contractual total",
+      "expected": 900000,
+      "actual": 900000,
+      "status": "PASS"
+    },
+    {
+      "id": "within year",
+      "expected": 500000,
+      "actual": 500000,
+      "status": "PASS"
+    },
+    {
+      "id": "cash gap",
+      "expected": -100000,
+      "actual": -100000,
+      "status": "PASS"
+    },
+    {
+      "id": "interest shock",
+      "expected": -10000,
+      "actual": -10000,
+      "status": "PASS"
+    },
+    {
+      "id": "FX shock",
+      "expected": 7500,
+      "actual": 7500,
+      "status": "PASS"
+    },
+    {
+      "id": "contractual vs carrying",
+      "expected": 60000,
+      "actual": 60000,
+      "status": "PASS"
+    }
+  ]
+}
