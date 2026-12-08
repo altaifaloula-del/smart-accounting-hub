@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-08",
+  "repository": "altaifaloula-del/smart-accounting-hub",
+  "baseline": "c3647370f76586aa44aa19c9510361e872f88d62",
+  "state": "IN_PROGRESS",
+  "current": "S01-baseline",
+  "next": "Audit units 09–16 at pinned baseline; continue 17–48 before repairs and expansion",
+  "acceptance": [
+    "Actual files and links verified",
+    "Source edition and paragraphs documented",
+    "Original cases and solutions",
+    "Executable positive, negative and boundary tests",
+    "Numeric precision verified",
+    "Browser tests recorded separately",
+    "Independent scientific review required for final approval"
+  ],
+  "stages": [
+    {
+      "id": 1,
+      "name": "المحاسبة المالية",
+      "state": "IN_PROGRESS"
+    },
+    {
+      "id": 2,
+      "name": "التفسيرات والمعايير السعودية",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 3,
+      "name": "التوسعة العلمية والحالات والأسئلة",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 4,
+      "name": "التكاليف",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 5,
+      "name": "الإدارية",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 6,
+      "name": "المراجعة",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 7,
+      "name": "الزكاة والضرائب",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 8,
+      "name": "الحكومية وغير الربحية",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 9,
+      "name": "القطاعية والرواتب",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 10,
+      "name": "التحليل والتمويل",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 11,
+      "name": "الخزينة",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 12,
+      "name": "ERP SAP/Odoo",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 13,
+      "name": "Excel وPower BI",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 14,
+      "name": "AI للمحاسبين",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 15,
+      "name": "الوكلاء والمهارات والأتمتة",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 16,
+      "name": "الرقابة والحوكمة",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 17,
+      "name": "SOCPA",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 18,
+      "name": "الشهادات الدولية",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 19,
+      "name": "مختبرات الشركات",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 20,
+      "name": "مختبر CFO",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 21,
+      "name": "الاختبارات الشاملة",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 22,
+      "name": "المراجعة العلمية والتقنية",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": 23,
+      "name": "تجهيز الإصدار النهائي",
+      "state": "NOT_STARTED"
+    }
+  ],
+  "baselineAudit": {
+    "indexLinks": 48,
+    "verifiedUnits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "evidence": "preview/quality/baseline-01-08.json",
+    "evidenceCommit": "8dc37c8a4fdc7cc8d0cc55c05e672eeb3f67edfc"
+  },
+  "knownIssues": [
+    "Unit 05 multiplication may exceed safe integer",
+    "Unit 06 multiplication may exceed safe integer and quantity step mismatch",
+    "Unit 10 tiny payment rounding edge cases",
+    "Units 15–48 abbreviated content and incomplete validation"
+  ],
+  "gates": {
+    "G0": "BLOCKED",
+    "scientificReview": "NOT_RUN",
+    "browser": "NOT_RUN"
+  },
+  "constraints": [
+    "Zero spend",
+    "No Muktasab/daily",
+    "No merge of research branch",
+    "No original index modification",
+    "Preview only",
+    "No concurrent execution; inspect latest commit before writes"
+  ]
+}
