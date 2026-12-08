@@ -1,0 +1,97 @@
+{
+  "status": "PARTIAL",
+  "basis": "six fetched audit reports and their embedded JSON; not a fresh full directory inventory",
+  "batches": [
+    {
+      "batch": 1,
+      "recorded": 37,
+      "recalculated": 21,
+      "pending": 16,
+      "files": 6
+    },
+    {
+      "batch": 2,
+      "recorded": 48,
+      "recalculated": 26,
+      "pending": 22,
+      "files": 6
+    },
+    {
+      "batch": 3,
+      "recorded": 51,
+      "recalculated": 21,
+      "pending": 30,
+      "files": 6
+    },
+    {
+      "batch": 4,
+      "recorded": 53,
+      "recalculated": 41,
+      "pending": 12,
+      "files": 6
+    },
+    {
+      "batch": 5,
+      "recorded": 69,
+      "recalculated": 67,
+      "pending": 2,
+      "files": 7
+    },
+    {
+      "batch": 6,
+      "recorded": 39,
+      "recalculated": 34,
+      "pending": 5,
+      "files": 4
+    }
+  ],
+  "totals": {
+    "files": 35,
+    "recorded": 297,
+    "recalculated": 210,
+    "pending": 87
+  },
+  "issues": [
+    {
+      "id": "QC-01",
+      "priority": "P1",
+      "issue": "Missing numeric inputs and exact dates",
+      "closure": "Recover original inputs or create separately labelled replacement cases; map each test ID and rerun."
+    },
+    {
+      "id": "QC-02",
+      "priority": "P1",
+      "issue": "Boolean and constant checks do not demonstrate engine behaviour",
+      "closure": "Executable positive and negative tests against actual engine."
+    },
+    {
+      "id": "QC-03",
+      "priority": "P1",
+      "issue": "Source paragraph and edition mismatches including IAS7 and IAS8",
+      "closure": "Verify authoritative edition and paragraph, Saudi applicability and independent review."
+    },
+    {
+      "id": "QC-04",
+      "priority": "P1",
+      "issue": "IFRS17 actuarial and IFRS7 risk assumptions unverified",
+      "closure": "Document assumptions and obtain qualified independent review."
+    },
+    {
+      "id": "QC-05",
+      "priority": "P2",
+      "issue": "Overlapping IFRS2 supplement and cross-standard checks",
+      "closure": "Unique competency and test IDs; distinguish duplicate from distinct case."
+    },
+    {
+      "id": "QC-06",
+      "priority": "P1",
+      "issue": "No full directory reconciliation or one-to-one mapping of 87 pending tests",
+      "closure": "Fetch inventory in bounded batches and map original IDs to audit results; no guessed mappings."
+    }
+  ],
+  "gates": {
+    "G0": "BLOCKED",
+    "G1": "IN_PROGRESS"
+  },
+  "restrictions": "No merge, publish, spend or changes to original files."
+}
