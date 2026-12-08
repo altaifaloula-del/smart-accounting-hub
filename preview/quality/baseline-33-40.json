@@ -1,0 +1,848 @@
+{
+  "date": "2026-12-08",
+  "head": "c90b3816fb6fcf11ca9c4e2c69b9eba1dc256d35",
+  "baseline": "c3647370f76586aa44aa19c9510361e872f88d62",
+  "method": "Executed actual inline JS in isolated V8 with mocked DOM; not real browser or scientific validation. Proposed domain tests explicitly identified in issues.",
+  "units": [
+    {
+      "unit": 33,
+      "path": "preview/financial-33.html",
+      "sha": "7f941159c7d4614a98e4c516f10d2f094a7574fa",
+      "baselineMatch": true,
+      "checks": [
+        {
+          "input": [
+            "1000000",
+            "850000"
+          ],
+          "expected": 150000,
+          "actual": 150000,
+          "pass": true
+        },
+        {
+          "input": [
+            "0",
+            "0"
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "input": [
+            "10",
+            "11"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "0.03",
+            "0.01"
+          ],
+          "expected": 0.02,
+          "actual": 0.02,
+          "pass": true
+        },
+        {
+          "input": [
+            "NaN",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "Infinity"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "100000001",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "-1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "ui": [
+            "",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "1.001",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "abc",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "unit": 34,
+      "path": "preview/financial-34.html",
+      "sha": "b88e26554bb514456528f43412c68fb3b2b3066a",
+      "baselineMatch": true,
+      "checks": [
+        {
+          "input": [
+            "2000000",
+            "1"
+          ],
+          "expected": 20000,
+          "actual": 20000,
+          "pass": true
+        },
+        {
+          "input": [
+            "100",
+            "0"
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "input": [
+            "100",
+            "-1"
+          ],
+          "expected": -1,
+          "actual": null,
+          "pass": false
+        },
+        {
+          "input": [
+            "100",
+            "0.01"
+          ],
+          "expected": 0.01,
+          "actual": 0.01,
+          "pass": true
+        },
+        {
+          "input": [
+            "NaN",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "Infinity"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "100000001",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "-1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "ui": [
+            "",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "1.001",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "abc",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "unit": 35,
+      "path": "preview/financial-35.html",
+      "sha": "f2dfb6b526738d2c5263c3ebcec8dbc4100fe2c7",
+      "baselineMatch": true,
+      "checks": [
+        {
+          "input": [
+            "10000",
+            "6"
+          ],
+          "expected": 20000,
+          "actual": 20000,
+          "pass": true
+        },
+        {
+          "input": [
+            "0",
+            "6"
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "1"
+          ],
+          "expected": 0.33,
+          "actual": 0.33,
+          "pass": true
+        },
+        {
+          "input": [
+            "1.5",
+            "6"
+          ],
+          "expected": null,
+          "actual": 3,
+          "pass": false
+        },
+        {
+          "input": [
+            "NaN",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "Infinity"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "100000001",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "-1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "ui": [
+            "",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "1.001",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "abc",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "unit": 36,
+      "path": "preview/financial-36.html",
+      "sha": "80e0a9589f6d84bb0db12474ed4b6260ab7d38d9",
+      "baselineMatch": true,
+      "checks": [
+        {
+          "input": [
+            "120000",
+            "145000"
+          ],
+          "expected": 25000,
+          "actual": 25000,
+          "pass": true
+        },
+        {
+          "input": [
+            "145000",
+            "120000"
+          ],
+          "expected": -25000,
+          "actual": -25000,
+          "pass": true
+        },
+        {
+          "input": [
+            "0",
+            "0"
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "input": [
+            "NaN",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "Infinity"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "100000001",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "-1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "ui": [
+            "",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "1.001",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "abc",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "unit": 37,
+      "path": "preview/financial-37.html",
+      "sha": "498bee81be7d13736b444198736d1b87300e389d",
+      "baselineMatch": true,
+      "checks": [
+        {
+          "input": [
+            "100000",
+            "5"
+          ],
+          "expected": 20000,
+          "actual": 20000,
+          "pass": true
+        },
+        {
+          "input": [
+            "100",
+            "0"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "0",
+            "5"
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "input": [
+            "100",
+            "3"
+          ],
+          "expected": 33.33,
+          "actual": 33.33,
+          "pass": true
+        },
+        {
+          "input": [
+            "NaN",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "Infinity"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "100000001",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "-1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "ui": [
+            "",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "1.001",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "abc",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "unit": 38,
+      "path": "preview/financial-38.html",
+      "sha": "78ff0e04aa295f92e71bd3711171dc8cfd6ebd96",
+      "baselineMatch": true,
+      "checks": [
+        {
+          "input": [
+            "500000",
+            "30000"
+          ],
+          "expected": 30000,
+          "actual": 30000,
+          "pass": true
+        },
+        {
+          "input": [
+            "0",
+            "100"
+          ],
+          "expected": 100,
+          "actual": 100,
+          "pass": true
+        },
+        {
+          "input": [
+            "100",
+            "0"
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "input": [
+            "NaN",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "Infinity"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "100000001",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "-1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "ui": [
+            "",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "1.001",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "abc",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "unit": 39,
+      "path": "preview/financial-39.html",
+      "sha": "4d6b74b1f535cc0cf3f5597a5092915523fe6810",
+      "baselineMatch": true,
+      "checks": [
+        {
+          "input": [
+            "400000",
+            "500000"
+          ],
+          "expected": 100000,
+          "actual": 100000,
+          "pass": true
+        },
+        {
+          "input": [
+            "500000",
+            "400000"
+          ],
+          "expected": -100000,
+          "actual": -100000,
+          "pass": true
+        },
+        {
+          "input": [
+            "0",
+            "0"
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "input": [
+            "NaN",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "Infinity"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "100000001",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "-1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "ui": [
+            "",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "1.001",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "abc",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "unit": 40,
+      "path": "preview/financial-40.html",
+      "sha": "225b52f70d24aea1972730db5be71dc8f0c0d7e3",
+      "baselineMatch": true,
+      "checks": [
+        {
+          "input": [
+            "300000",
+            "100000"
+          ],
+          "expected": 200000,
+          "actual": 200000,
+          "pass": true
+        },
+        {
+          "input": [
+            "100000",
+            "300000"
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "input": [
+            "100",
+            "100"
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "input": [
+            "-100",
+            "20"
+          ],
+          "expected": 0,
+          "actual": null,
+          "pass": false
+        },
+        {
+          "input": [
+            "NaN",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "Infinity"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "100000001",
+            "1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "input": [
+            "1",
+            "-1"
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "ui": [
+            "",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "1.001",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "ui": [
+            "abc",
+            "1"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "checks": 85,
+    "passed": 82,
+    "failed": 3
+  },
+  "issues": [
+    "34: signed interest-rate sensitivity rejected by both calculator and UI; proposed signed scenario support",
+    "35: fractional option count accepted; proposed whole-option domain for this simplified example",
+    "40: negative net inflows rejected; positive-CSM-only scope disclosed, but negative net inflows are valid for onerous scenarios; expand or explicitly restrict scope",
+    "33–40: source editions/paragraphs and real browser tests pending"
+  ]
+}
