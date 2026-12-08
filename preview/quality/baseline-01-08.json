@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-08",
+  "base": "c3647370f76586aa44aa19c9510361e872f88d62",
+  "scope": "Static source checks only; no browser or scientific approval",
+  "rows": [
+    {
+      "n": 1,
+      "sha": "be08410d2e090147302a2eebca10facfeda0ffee",
+      "rtl": true,
+      "uniqueIds": true,
+      "missingRefs": [],
+      "syntax": true,
+      "bytes": 5415
+    },
+    {
+      "n": 2,
+      "sha": "3558dd4e4582f0150c09ffeca9a1e6e048c3bd4f",
+      "rtl": true,
+      "uniqueIds": true,
+      "missingRefs": [],
+      "syntax": true,
+      "bytes": 5217
+    },
+    {
+      "n": 3,
+      "sha": "ff58d291bde80d941b5f674c7fef5917c77460a5",
+      "rtl": true,
+      "uniqueIds": true,
+      "missingRefs": [],
+      "syntax": true,
+      "bytes": 5950
+    },
+    {
+      "n": 4,
+      "sha": "c0353e2c9a2921119eb24ec5912986a8368a5c2b",
+      "rtl": true,
+      "uniqueIds": true,
+      "missingRefs": [],
+      "syntax": true,
+      "bytes": 5622
+    },
+    {
+      "n": 5,
+      "sha": "9f376c80f92eb192a9db571165a9f430f2a3f49f",
+      "rtl": true,
+      "uniqueIds": true,
+      "missingRefs": [],
+      "syntax": true,
+      "bytes": 6268
+    },
+    {
+      "n": 6,
+      "sha": "bc3d144b81573275f09ebce29a8c411a10315f5c",
+      "rtl": true,
+      "uniqueIds": true,
+      "missingRefs": [],
+      "syntax": true,
+      "bytes": 5657
+    },
+    {
+      "n": 7,
+      "sha": "f83f97fb831e3d86c350de81df92fe4bad6c78c2",
+      "rtl": true,
+      "uniqueIds": true,
+      "missingRefs": [],
+      "syntax": true,
+      "bytes": 5862
+    },
+    {
+      "n": 8,
+      "sha": "58ab0f87452337112c03911253dd037cbbcf4ab9",
+      "rtl": true,
+      "uniqueIds": true,
+      "missingRefs": [],
+      "syntax": true,
+      "bytes": 5457
+    }
+  ]
+}
