@@ -4,7 +4,7 @@
   "baseline": "c3647370f76586aa44aa19c9510361e872f88d62",
   "state": "IN_PROGRESS",
   "current": "S01-baseline",
-  "next": "Audit pinned units 33–40, then 41–48; repair and rerun before expansion",
+  "next": "Audit pinned units 41–48; repair and rerun before expansion",
   "acceptance": [
     "Actual files and links verified",
     "Source edition and paragraphs documented",
@@ -165,7 +165,15 @@
       29,
       30,
       31,
-      32
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
     ],
     "evidence": "preview/quality/baseline-01-08.json",
     "evidenceCommit": "8dc37c8a4fdc7cc8d0cc55c05e672eeb3f67edfc",
@@ -197,6 +205,14 @@
         "passed": 55,
         "failed": 4,
         "issues": 5
+      },
+      {
+        "path": "preview/quality/baseline-33-40.json",
+        "commit": "f704d7255a613a41b3cfb5bea944f55388d992ab",
+        "checks": 85,
+        "passed": 82,
+        "failed": 3,
+        "issues": 4
       }
     ]
   },
@@ -220,7 +236,11 @@
     "29: negative half-cent rounds toward positive infinity; proposed symmetric rounding policy",
     "30: negative prior cumulative profit rejected although loss is valid",
     "31: fractional year allowed; clarify scope and rounding policy",
-    "25–32: scientific references and browser validation remain pending"
+    "25–32: scientific references and browser validation remain pending",
+    "34: signed interest-rate sensitivity rejected by both calculator and UI; proposed signed scenario support",
+    "35: fractional option count accepted; proposed whole-option domain for this simplified example",
+    "40: negative net inflows rejected; positive-CSM-only scope disclosed, but negative net inflows are valid for onerous scenarios; expand or explicitly restrict scope",
+    "33–40: source editions/paragraphs and real browser tests pending"
   ],
   "gates": {
     "G0": "BLOCKED",
