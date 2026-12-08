@@ -4,7 +4,7 @@
   "baseline": "c3647370f76586aa44aa19c9510361e872f88d62",
   "state": "IN_PROGRESS",
   "current": "S01-baseline",
-  "next": "Audit pinned units 25–32; continue baseline through 48, then repair and rerun before expansion",
+  "next": "Audit pinned units 33–40, then 41–48; repair and rerun before expansion",
   "acceptance": [
     "Actual files and links verified",
     "Source edition and paragraphs documented",
@@ -157,7 +157,15 @@
       21,
       22,
       23,
-      24
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
     ],
     "evidence": "preview/quality/baseline-01-08.json",
     "evidenceCommit": "8dc37c8a4fdc7cc8d0cc55c05e672eeb3f67edfc",
@@ -181,6 +189,14 @@
         "passed": 37,
         "failed": 8,
         "issues": 7
+      },
+      {
+        "path": "preview/quality/baseline-25-32.json",
+        "commit": "46412d8f4fee250c9621c2ec6c327da0a1596a64",
+        "checks": 59,
+        "passed": 55,
+        "failed": 4,
+        "issues": 5
       }
     ]
   },
@@ -199,7 +215,12 @@
     "20: remaining proportion above 100% accepted; loss sale outside stated scope accepted",
     "21: negative carrying amount possible without loss-limit or distribution scenario explanation; negative profit excluded by design",
     "23: negative adjustment excluded; clarify scope rather than assume signed adjustments supported",
-    "24: binary rounding at exact half-cent requires verification"
+    "24: binary rounding at exact half-cent requires verification",
+    "27: numerator greater than total accepted; proposed domain constraint",
+    "29: negative half-cent rounds toward positive infinity; proposed symmetric rounding policy",
+    "30: negative prior cumulative profit rejected although loss is valid",
+    "31: fractional year allowed; clarify scope and rounding policy",
+    "25–32: scientific references and browser validation remain pending"
   ],
   "gates": {
     "G0": "BLOCKED",
