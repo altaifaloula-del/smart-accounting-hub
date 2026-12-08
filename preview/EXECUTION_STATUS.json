@@ -4,7 +4,7 @@
   "baseline": "c3647370f76586aa44aa19c9510361e872f88d62",
   "state": "IN_PROGRESS",
   "current": "S01-baseline",
-  "next": "Audit pinned units 17–24; continue baseline through 48, then repair and rerun before expansion",
+  "next": "Audit pinned units 25–32; continue baseline through 48, then repair and rerun before expansion",
   "acceptance": [
     "Actual files and links verified",
     "Source edition and paragraphs documented",
@@ -149,7 +149,15 @@
       13,
       14,
       15,
-      16
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
     ],
     "evidence": "preview/quality/baseline-01-08.json",
     "evidenceCommit": "8dc37c8a4fdc7cc8d0cc55c05e672eeb3f67edfc",
@@ -165,6 +173,14 @@
         "passed": 21,
         "failed": 1,
         "issues": 4
+      },
+      {
+        "path": "preview/quality/baseline-17-24.json",
+        "commit": "c3309690c0ad9663fedfbec9e8b5f8dcd3223cb5",
+        "checks": 45,
+        "passed": 37,
+        "failed": 8,
+        "issues": 7
       }
     ]
   },
@@ -176,7 +192,14 @@
     "Unit 10 confirmed negative balance: payment 1 halala, rate 1%, 18 years",
     "Unit 13 invalid direct decision enums return disclose",
     "Unit 15 confirmed 0.01 SAR deferred tax rounded to zero; rate validation absent",
-    "Unit 16 zero FX rate accepted"
+    "Unit 16 zero FX rate accepted",
+    "17: months above 12 accepted in annual-period simplified lab; negative direct inputs accepted",
+    "18: loss rate above 100% accepted; nonfinite direct inputs not rejected",
+    "19: nonfinite direct inputs not rejected; UI excludes negative identifiable net assets (scope limitation)",
+    "20: remaining proportion above 100% accepted; loss sale outside stated scope accepted",
+    "21: negative carrying amount possible without loss-limit or distribution scenario explanation; negative profit excluded by design",
+    "23: negative adjustment excluded; clarify scope rather than assume signed adjustments supported",
+    "24: binary rounding at exact half-cent requires verification"
   ],
   "gates": {
     "G0": "BLOCKED",
