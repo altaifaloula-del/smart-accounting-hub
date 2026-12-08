@@ -1,0 +1,643 @@
+{
+  "date": "2026-12-08",
+  "ref": "c3647370f76586aa44aa19c9510361e872f88d62",
+  "verifiedAgainstHead": "ed06aace4971e7c731e6a6230bd404f0ff4feb5a",
+  "method": "Actual inline scripts executed with minimal DOM stub; proposed domain and symmetric rounding expectations, not browser or scientific validation",
+  "rows": [
+    {
+      "unit": 25,
+      "blob": "cb188e453f4c4ae98a6ccdf78ec89e8b73ac05a6",
+      "uniqueIds": true,
+      "previousLink": true,
+      "tests": [
+        {
+          "args": [
+            1000000,
+            1150000,
+            80000
+          ],
+          "expected": 150000,
+          "actual": 150000,
+          "pass": true
+        },
+        {
+          "args": [
+            100,
+            80,
+            0
+          ],
+          "expected": -20,
+          "actual": -20,
+          "pass": true
+        },
+        {
+          "args": [
+            0,
+            0,
+            0
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "args": [
+            100,
+            "NaN",
+            0
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        }
+      ],
+      "dom": [
+        {
+          "input": [
+            "1000000",
+            "1150000",
+            "80000"
+          ],
+          "expected": "150000.00",
+          "actual": "150000.00",
+          "pass": true
+        },
+        {
+          "input": [
+            "",
+            "",
+            ""
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "input": [
+            "abc",
+            "abc",
+            "abc"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "unit": 26,
+      "blob": "9d210276ed5606c30dc360afdb996df856fbad1e",
+      "uniqueIds": true,
+      "previousLink": true,
+      "tests": [
+        {
+          "args": [
+            500000,
+            470000,
+            20000
+          ],
+          "expected": 50000,
+          "actual": 50000,
+          "pass": true
+        },
+        {
+          "args": [
+            100,
+            120,
+            10
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "args": [
+            100,
+            10,
+            20
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "args": [
+            100,
+            0,
+            0
+          ],
+          "expected": 100,
+          "actual": 100,
+          "pass": true
+        }
+      ],
+      "dom": [
+        {
+          "input": [
+            "500000",
+            "470000",
+            "20000"
+          ],
+          "expected": "50000.00",
+          "actual": "50000.00",
+          "pass": true
+        },
+        {
+          "input": [
+            "",
+            "",
+            ""
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "input": [
+            "abc",
+            "abc",
+            "abc"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "unit": 27,
+      "blob": "5c98b3c3b8764d82cc43fa64deef14dc87dc6ad5",
+      "uniqueIds": true,
+      "previousLink": true,
+      "tests": [
+        {
+          "args": [
+            120000,
+            1000000
+          ],
+          "expected": 12,
+          "actual": 12,
+          "pass": true
+        },
+        {
+          "args": [
+            0,
+            100
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "args": [
+            100,
+            0
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "args": [
+            101,
+            100
+          ],
+          "expected": null,
+          "actual": 101,
+          "pass": false
+        },
+        {
+          "args": [
+            1,
+            32
+          ],
+          "expected": 3.13,
+          "actual": 3.13,
+          "pass": true
+        }
+      ],
+      "dom": [
+        {
+          "input": [
+            "120000",
+            "1000000"
+          ],
+          "expected": "12.00",
+          "actual": "12.00",
+          "pass": true
+        },
+        {
+          "input": [
+            "",
+            ""
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "input": [
+            "abc",
+            "abc"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "unit": 28,
+      "blob": "a145c233c11e16943065acd5a9fa9b50b0df43e5",
+      "uniqueIds": true,
+      "previousLink": true,
+      "tests": [
+        {
+          "args": [
+            40000,
+            60000
+          ],
+          "expected": 100000,
+          "actual": 100000,
+          "pass": true
+        },
+        {
+          "args": [
+            0,
+            0
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "args": [
+            -1,
+            100
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "args": [
+            0.01,
+            0.02
+          ],
+          "expected": 0.03,
+          "actual": 0.03,
+          "pass": true
+        }
+      ],
+      "dom": [
+        {
+          "input": [
+            "40000",
+            "60000"
+          ],
+          "expected": "100000.00",
+          "actual": "100000.00",
+          "pass": true
+        },
+        {
+          "input": [
+            "",
+            ""
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "input": [
+            "abc",
+            "abc"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "unit": 29,
+      "blob": "5a02982b16a343f6fae14f9be50719ddbb054a1e",
+      "uniqueIds": true,
+      "previousLink": true,
+      "tests": [
+        {
+          "args": [
+            900000,
+            300000
+          ],
+          "expected": 3,
+          "actual": 3,
+          "pass": true
+        },
+        {
+          "args": [
+            -100,
+            50
+          ],
+          "expected": -2,
+          "actual": -2,
+          "pass": true
+        },
+        {
+          "args": [
+            100,
+            0
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "args": [
+            1,
+            32
+          ],
+          "expected": 0.03,
+          "actual": 0.03,
+          "pass": true
+        },
+        {
+          "args": [
+            -1,
+            8
+          ],
+          "expected": -0.13,
+          "actual": -0.12,
+          "pass": false
+        }
+      ],
+      "dom": [
+        {
+          "input": [
+            "900000",
+            "300000"
+          ],
+          "expected": "3.00",
+          "actual": "3.00",
+          "pass": true
+        },
+        {
+          "input": [
+            "",
+            ""
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "input": [
+            "abc",
+            "abc"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "unit": 30,
+      "blob": "a1a1fb292b44b9c835e7e15689152069e34042fa",
+      "uniqueIds": true,
+      "previousLink": true,
+      "tests": [
+        {
+          "args": [
+            300000,
+            120000
+          ],
+          "expected": 180000,
+          "actual": 180000,
+          "pass": true
+        },
+        {
+          "args": [
+            100,
+            200
+          ],
+          "expected": -100,
+          "actual": -100,
+          "pass": true
+        },
+        {
+          "args": [
+            -100,
+            -200
+          ],
+          "expected": 100,
+          "actual": null,
+          "pass": false
+        },
+        {
+          "args": [
+            100,
+            -20
+          ],
+          "expected": 120,
+          "actual": null,
+          "pass": false
+        }
+      ],
+      "dom": [
+        {
+          "input": [
+            "300000",
+            "120000"
+          ],
+          "expected": "180000.00",
+          "actual": "180000.00",
+          "pass": true
+        },
+        {
+          "input": [
+            "",
+            ""
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "input": [
+            "abc",
+            "abc"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "unit": 31,
+      "blob": "ad9cce73306a4953e5858e876c8eec20b8bbb4c7",
+      "uniqueIds": true,
+      "previousLink": true,
+      "tests": [
+        {
+          "args": [
+            60000,
+            3
+          ],
+          "expected": 20000,
+          "actual": 20000,
+          "pass": true
+        },
+        {
+          "args": [
+            0,
+            3
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "args": [
+            100,
+            0
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "args": [
+            -1,
+            3
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "args": [
+            1,
+            8
+          ],
+          "expected": 0.13,
+          "actual": 0.13,
+          "pass": true
+        }
+      ],
+      "dom": [
+        {
+          "input": [
+            "60000",
+            "3"
+          ],
+          "expected": "20000.00",
+          "actual": "20000.00",
+          "pass": true
+        },
+        {
+          "input": [
+            "",
+            ""
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "input": [
+            "abc",
+            "abc"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "unit": 32,
+      "blob": "6578c07e37005ddf8e1a526a382fc43c20f0baed",
+      "uniqueIds": true,
+      "previousLink": true,
+      "tests": [
+        {
+          "args": [
+            100000,
+            35000
+          ],
+          "expected": 65000,
+          "actual": 65000,
+          "pass": true
+        },
+        {
+          "args": [
+            100,
+            120
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "args": [
+            100,
+            -1
+          ],
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "args": [
+            0,
+            0
+          ],
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        }
+      ],
+      "dom": [
+        {
+          "input": [
+            "100000",
+            "35000"
+          ],
+          "expected": "65000.00",
+          "actual": "65000.00",
+          "pass": true
+        },
+        {
+          "input": [
+            "",
+            ""
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        },
+        {
+          "input": [
+            "abc",
+            "abc"
+          ],
+          "expected": "تحقق من المدخلات",
+          "actual": "تحقق من المدخلات",
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "checks": 59,
+  "passed": 55,
+  "failed": 4,
+  "issues": [
+    "27: numerator greater than total accepted; proposed domain constraint",
+    "29: negative half-cent rounds toward positive infinity; proposed symmetric rounding policy",
+    "30: negative prior cumulative profit rejected although loss is valid",
+    "31: fractional year allowed; clarify scope and rounding policy",
+    "25–32: scientific references and browser validation remain pending"
+  ]
+}
